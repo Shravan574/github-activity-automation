@@ -1,0 +1,18 @@
+# Credentials
+.env
+
+# Database & Logs
+state.db
+activity.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
